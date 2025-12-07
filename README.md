@@ -1,2 +1,2 @@
-# House-price-prediction
+# House-price-predication
 Using ML in Python
